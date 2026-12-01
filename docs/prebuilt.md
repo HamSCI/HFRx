@@ -2,6 +2,7 @@
 layout: page
 title: Prebuilt Station Assembly
 permalink: /prebuilt/
+updated: 2026-12-01
 ---
 
 <!-- ## and ### headings appear in sidebar automatically (limit set in sidebar.html)-->

@@ -4,8 +4,26 @@ authors:
 - family-names: "Collins"
   given-names: "Kristina"
   orcid: "https://orcid.org/0000-0002-3816-1948"
+- family-names: "Doler"
+  given-names: "Dave"
+  orcid: ""
+- family-names: "Mikitin"
+  given-names: "Gary"
+  orcid: "0000-0002-0669-8804"
+- family-names: "Moran"
+  given-names: "Emma"
+  orcid: ""
+- family-names: "Gregorovic"
+  given-names: "Santino"
+  orcid: ""
+- family-names: "Lai"
+  given-names: "Jason"
+  orcid: ""
+- family-names: "Chaturvedi"
+  given-names: "Sanika"
+  orcid: ""
 title: "HFRx Documentation"
 version: 1.0.0
-doi: 10.5281/zenodo.1234
-date-released: 2026-08-05
-url: "https://github.com/HamSCI/hamsci-hardware"
+doi: 
+date-released: 2026-12-15
+url: "https://github.com/HamSCI/HFRx"

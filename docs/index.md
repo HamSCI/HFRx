@@ -39,7 +39,7 @@ The PSWS project is a joint endeavor between professional researchers and volunt
 * How can I make measurements in my own backyard that will help improve my amateur radio operations?
 
 
-This project is led by the [The University of Scranton](http://scranton.edu/), in collaboration with the [Tucson Amateur Packet Radio, Inc.](https://tapr.org/) (TAPR), [Case Western Reserve University](https://case.edu/),  the [University of Alabama](http://ua.edu/), the [New Jersey Institute of Technology Center for Solar Terrestrial Research (NJIT-CSTR)](http://centers.njit.edu/cstr/cstr-home/), the [Space Science Institute](www.spacescience.org), and the [Massachusetts Institute of Technology Haystack Observatory](https://www.haystack.mit.edu/), as a part of [Ham Radio Science Citizen Investigation](hamsci.org).
+This project is led by the [The University of Scranton](http://scranton.edu/), in collaboration with the [Tucson Amateur Packet Radio, Inc.](https://tapr.org/) (TAPR), [Case Western Reserve University](https://case.edu/),  the [University of Alabama](http://ua.edu/), the [New Jersey Institute of Technology Center for Solar Terrestrial Research (NJIT-CSTR)](http://centers.njit.edu/cstr/cstr-home/), the [Space Science Institute](https://www.spacescience.org), and the [Massachusetts Institute of Technology Haystack Observatory](https://www.haystack.mit.edu/), as a part of [Ham Radio Science Citizen Investigation](https://hamsci.org).
 
 <!--### Theory of Operation
 

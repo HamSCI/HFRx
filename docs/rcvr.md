@@ -2,19 +2,20 @@
 layout: page
 title: Receiver Hardware
 permalink: /rcvr/
+updated: 2026-12-01
 ---
 
 
 
 <!-- ## and ### headings appear in sidebar automatically (limit set in sidebar.html)-->
 
-# Receiver Assembly
+## Receiver Assembly
 The HF PSWS Receiver is a direct-sampling, GPS-disciplined Software Defined Radio (SDR) system able to simultaneously receive and process the full MF and HF bands (from 0.3 to 30 MHz). The instrument uses a commercially available RX-888 MkII 16-bit SDR receiver, with additional filters and a GPSDO interface (described in detail below) custom-designed built, supplied and supported by Turn Island Systems, via project participant Paul Elliott 9WB6CXC). To complete the instrument, it requires a computer to run orchestration software, such a Beelink, an external GPSDO, and an antenna.
 
 The receiver makes two primary types of observations: HF Doppler measurements (measurements of the Doppler shifts of the transmissions of HF government time standard stations, such as WWV and CHU) and WSPR/FST4W decodes (signal and noise estimates for each WSPR spot, and Doppler shift measurements, when precision frequency references are available).
 
 
-<img width="1153" height="768" alt="image" src="https://github.com/user-attachments/assets/09158652-4179-42b9-b3e7-08c8a1aafb6c" />
+<img width="1153" height="768" alt="Assembled HFRx receiver on its mounting plate" src="https://github.com/user-attachments/assets/09158652-4179-42b9-b3e7-08c8a1aafb6c" />
 
 ## Fabricate Mounting Plate and Cover
 
@@ -28,22 +29,22 @@ The receiver makes two primary types of observations: HF Doppler measurements (m
 If sourcing a 50mm hex brass spacer is difficult, use a combination of a 40mm + 10mm hex space to provide the sufficient headroom  
 
 Lay out and drill the mounting holes per this plan:
-<img width="1050" height="809" alt="image" src="https://github.com/user-attachments/assets/17e8cbbb-925a-48c2-a16b-f07f3ecf7f47" />
+<img width="1050" height="809" alt="Drilling plan for the mounting holes in the 8 x 10 in aluminum plate" src="https://github.com/user-attachments/assets/17e8cbbb-925a-48c2-a16b-f07f3ecf7f47" />
 
 
 ## Fabricate Component Mounts and Hold-Downs
 
 |  Item  |  Source  |
 |---------|----------|
-| 40mm Fan Holder | [GDrive](https://drive.google.com/file/d/1ZR34g1ZgH7q--fjzyhHHjl_GkNwuVO9y/view?usp=sharing) |
-| TIS 30Mhz Filter | [GDrive](https://drive.google.com/file/d/1IrFu1ZWpXSL4lWpJRmOSIEOuSLvdFMrz/view?usp=sharing) |
-| Leo Bodnar LBE-1420 | [GDrive](https://drive.google.com/file/d/1xLlqFm57mBD5PPnAO138lJIPyoZd7v_A/view?usp=sharing) |
-| RX-888 Mk II SDR | [GDrive](https://drive.google.com/file/d/1ySCSn3g5AbmjJ8bsmYNKOUIU5xIs7jpk/view?usp=sharing) |  
+| 40mm Fan Holder | [Fan holder STL (Google Drive)](https://drive.google.com/file/d/1ZR34g1ZgH7q--fjzyhHHjl_GkNwuVO9y/view?usp=sharing) |
+| TIS 30Mhz Filter | [Filter mount STL (Google Drive)](https://drive.google.com/file/d/1IrFu1ZWpXSL4lWpJRmOSIEOuSLvdFMrz/view?usp=sharing) |
+| Leo Bodnar LBE-1420 | [LBE-1420 mount STL (Google Drive)](https://drive.google.com/file/d/1xLlqFm57mBD5PPnAO138lJIPyoZd7v_A/view?usp=sharing) |
+| RX-888 Mk II SDR | [RX-888 mount STL (Google Drive)](https://drive.google.com/file/d/1ySCSn3g5AbmjJ8bsmYNKOUIU5xIs7jpk/view?usp=sharing) |
 
 PLA works fine for these components. While you can use ABS, there are no heavy structural requirements. 15% infill is sufficient.  
-<img width="1153" height="768" alt="image" src="https://github.com/user-attachments/assets/78566f5b-1802-4ac2-9dab-d14514dd2a59" />
+<img width="1153" height="768" alt="3D-printed hold-downs for the fan, filter, GPS clock and RX-888" src="https://github.com/user-attachments/assets/78566f5b-1802-4ac2-9dab-d14514dd2a59" />
 
-Download the required .stl files from this repository: [HRFx PSWS .stl files](https://drive.google.com/drive/folders/1YeJeeC-uSJrnpS0maQg5exwwV9ubscKA?usp=sharing)  
+Download the required .stl files from this repository: [HFRx PSWS .stl files](https://drive.google.com/drive/folders/1YeJeeC-uSJrnpS0maQg5exwwV9ubscKA?usp=sharing)  
 
 ## Modify the RX-888 SDR 
 Before connecting the RX-888 SDR to anything, there are some necessary modifications to make. We need a sampling clock with an accuracy of 10 mHz, which is higher what the RX-888 internal oscillator provides, so we need to connect the RX-888's circuit board to an external clock. And the RX-888 has poor thermal control which can be addressed by adding a large thermal pad to the bottom of the board. [The RX888 Clock Kit and Thermal Pad ](https://tapr.org/product/rx888-clock-kit-and-thermal-pad/) contains the supplies to make these modifications, and the manual for it is available online [RX888 Clock Kit Manual](https://turnislandsystems.com/wp-content/uploads/2024/05/RX888-Kit-2.pdf).
@@ -56,6 +57,9 @@ Before connecting the RX-888 SDR to anything, there are some necessary modificat
 | GPS Clock+Thermal kit | [TAPR RX-888 Clock kit and thermal pad](https://tapr.org/product/rx888-clock-kit-and-thermal-pad/)                      | [Instructions](https://turnislandsystems.com/wp-content/uploads/2024/05/RX888-Kit-2.pdf)                       |
 
 ###  Modification Procedure
+
+> **NOTICE**  Static discharge can damage the RX-888 board. Wear an anti-static wrist strap before you open the case. A damaged board must be replaced.
+
 - [ ] Step 1: Open the RX888 MkII and remove the board.    
 - [ ] Step 2: Remove the two white pads from the non-component side  
 <img width="740" height="488" alt="pads" src="https://github.com/user-attachments/assets/031d3a64-56fa-4f1e-a52c-d24328f6e6bd" />
@@ -80,13 +84,13 @@ Before connecting the RX-888 SDR to anything, there are some necessary modificat
  - Visit the [Leo Bodnar website](http://www.leobodnar.com/shop/) and select your GPS Disciplined Oscillator model and download the configuration software for your operating system. Note: Use a different PC than the PSWS Beelink to run the Bodnar configuration software.
  - Connect the GPS to your PC — the LED will light up and start the configuration software  
 
-<img width="452" height="582" alt="image" src="https://github.com/user-attachments/assets/2811b0fa-656c-4631-af6c-79cc22c9bde3" />  
+<img width="452" height="582" alt="Leo Bodnar configuration software with the Hz box set to 27000000" src="https://github.com/user-attachments/assets/2811b0fa-656c-4631-af6c-79cc22c9bde3" />  
 
  - In the `Hz` box, enter `27000000` and click **Set Frequency** > This sets the output to **27 MHz**, which is the required clock frequency for the RX-888
  - Disconnect the GPS from your PC
  - Confirm LBE-1420 GPSDO via the `Diagnostics` button:
 
-<img width="543" height="445" alt="image" src="https://github.com/user-attachments/assets/9160507b-0668-4c48-b2ff-e8ed64deb28a" />
+<img width="543" height="445" alt="Leo Bodnar Diagnostics window showing GPS lock" src="https://github.com/user-attachments/assets/9160507b-0668-4c48-b2ff-e8ed64deb28a" />
 
 Connect the LBE-1420 GPS clock's SMA output to the RX-888 TAPR clock-modified GPS-in on the new end board, then connect both the RX888 and the LBE-1420 devices to the PSWS Beelink computer via their USB cables to a USB-3 port (blue tab).
 
@@ -96,7 +100,7 @@ Connect the LBE-1420 GPS clock's SMA output to the RX-888 TAPR clock-modified GP
 > - 🟢 Green — RX-888 to PC
 
 ## Assemble System
-<img width="1153" height="690" alt="image" src="https://github.com/user-attachments/assets/8ed33bf5-7327-4655-8c0a-be01fbc78bbc" />
+<img width="1153" height="690" alt="Components and 3D-printed hold-downs laid out on the taped aluminum plate, next to the drilling drawing for the base" src="https://github.com/user-attachments/assets/8ed33bf5-7327-4655-8c0a-be01fbc78bbc" />
 
 ### System Diagram
-<img width="1126" height="883" alt="image" src="https://github.com/user-attachments/assets/7aa3be83-437b-482b-9f17-ad3fe38da1c9" />  
+<img width="1126" height="883" alt="System diagram: antenna, filter, time sync, RX-888, GPS clock and Beelink PC" src="https://github.com/user-attachments/assets/7aa3be83-437b-482b-9f17-ad3fe38da1c9" />  

@@ -25,14 +25,14 @@ The guide was rebuilt in Fall 2026 as a CWRU senior project (ECSE 398) with HamS
 <summary>To fix or add something on a page:</summary>
 
 1. On the page, click **Edit this page on GitHub**. GitHub opens the page's `.md` file.
-2. Make your change.
-3. In the front matter at the top of the file, update two lines:
+2. Create a branch or fork. GitHub opens a pull request (PR).
+3. Make your change.
+4. In the front matter at the top of the file, update two lines:
    - `updated:` today's date, as YYYY-MM-DD
    - `authors:` add your name if it is not there
-4. Check your change against the rules in [How strictly the rules apply](#how-strictly-the-rules-apply).
-5. Click **Propose changes**. GitHub creates a branch or fork for you and opens a pull request (PR).
-6. In the PR description, say what you changed and why. For a [structural change](#content-changes-and-structural-changes), also name the design decision it affects.
-7. A reviewer who did not write the change checks it and merges it into `main` (rule R-5). The live site rebuilds within a few minutes.
+5. Check your change against the rules in [How strictly the rules apply](#how-strictly-the-rules-apply).
+7. In the PR description, say what you changed and why. For a [structural change](#content-changes-and-structural-changes), also name the design decision it affects.
+8. A reviewer who did not write the change checks it and merges it into `main` (rule R-5). The live site rebuilds within a few minutes.
 
 You only touch the page you edit. Site-wide files such as `_config.yml` are for maintainers.
 

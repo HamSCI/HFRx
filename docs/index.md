@@ -11,7 +11,7 @@ permalink: /
 
 Welcome to our documentation site for the HamSCI HRFx Personal Space Weather Station - PSWS. Browse the pages linked in the header for information about the project, how to build and admin your own PSWS, and how to contribute your received data to the HamSCI PSWS Project!
 
-If you find an error or have a problem with any part of the project, please let us know by [**opening a new issue**](../issues/new). This leaves a public record of outstanding issues and solutions that can help others. 
+If you find an error or have a problem with any part of the project, please let us know by [**opening a new issue**](https://github.com/HamSCI/HFRx/issues/new/choose). This leaves a public record of outstanding issues and solutions that can help others. 
 
 
 ___

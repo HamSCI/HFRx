@@ -1,97 +1,229 @@
 ---
-layout: archive
-title: Contributors
-permalink: /contributors/
+layout: page
+title: Contributing to the HFRx Documentation
+permalink: /contributing/
+updated: 2026-12-01
+authors: Santino Gregorovic, Jason Lai, Sanika Chaturvedi
 ---
+## Introduction
 
-<div class="doc-layout">
+This page is for anyone who changes the HFRx guide. It explains how to contribute, why the guide is built the way it is, and the rules every page follows.
 
-<details class="sidebar archive-toc" markdown="1" open>
-<summary class="sidebar-title" title="Contents"><span>Contents</span></summary>
+The rules come from published standards. Every rule names its basis: a clause in a standard, or a team choice with the reason. When someone asks "why was this done this way?", this page should have the answer.
 
-* TOC
-{:toc}
+The guide was rebuilt in Fall 2026 as a CWRU senior project (ECSE 398) with HamSCI. That work is a foundation, not a finished product. Some parts are still incomplete, and they are tracked as [GitHub issues](https://github.com/HamSCI/HFRx/issues). Please build on the foundation. If you want to change it, the [design decisions](#why-the-guide-is-built-this-way) below explain what each choice was for, so you can change it for a reason.
+
+## Quick start
+
+<details markdown="1" open>
+<summary>To fix or add something on a page:</summary>
+
+1. On the page, click **Edit this page on GitHub**. GitHub opens the page's `.md` file.
+2. Make your change.
+3. In the front matter at the top of the file, update two lines:
+   - `updated:` today's date, as YYYY-MM-DD
+   - `authors:` add your name if it is not there
+4. Check your change against the rules in [How strictly the rules apply](#how-strictly-the-rules-apply).
+5. Click **Propose changes**. GitHub creates a branch or fork for you and opens a pull request (PR).
+6. In the PR description, say what you changed and why. For a [structural change](#content-changes-and-structural-changes), also name the design decision it affects.
+7. A reviewer who did not write the change checks it and merges it into `main` (rule R-5). The live site rebuilds within a few minutes.
+
+You only touch the page you edit. Site-wide files such as `_config.yml` are for maintainers.
+
+To report a problem without fixing it, [open an issue](https://github.com/HamSCI/HFRx/issues/new/choose). Use the bug report template for an error on a page.
 
 </details>
 
-<div class="doc-content" markdown="1">
+## How strictly the rules apply
 
-**Release:** draft · **Date:** 2026-11-10 · **Authors:** Santino Gregorovic, Jason Lai, Sanika Chaturvedi · **License:** to be decided (see R-3)
+The senior project had to prove every rule. Each rule on this page is traced to a clause in a published standard, and the team enforced all of them. **Future contributions do not need that level of proof.**
 
-## Why was ___ done this way?
+From here on, the rules are the shared style guide. Their job is to keep the guide **uniform**, so a reader can move from one section to the next without learning a new layout. They are not meant to stop anyone from adding or fixing content. You do not need to read the standards. The rule tables tell you what to do, and the Basis column says why, for anyone who asks.
 
-When a reviewer asks "Why was the documentation organized this way?" or "Why is this rule/formatting/statement important" or something of the sort, this page shall explain why.
+A uniform, polished guide still takes work. It just puts that work in the right places: a review on every change, and a full check before every release.
 
-This page sets the standards that the HFRx guide is built on and the rules that follow from them. Every rule names its basis - a clause in a published standard, or a team choice with the reason.
+<details markdown="1" open>
+<summary>The three levels</summary>
 
-This page is for the creation of the About, Preparation, Materials, Build, and Operation sections. It could also be left for future contributors who will revise these sections
+| Level | Rules | What the reviewer does |
+|---|---|---|
+| **Must** | • Safety messages: SM-1 to SM-7<br>• Warning before the step it applies to: P-7<br>• Parts and commands are correct and tested: R-4<br>• Alt text on images: F-5<br>• Real heading structure: S-5<br>• Text contrast: V-3<br>• Review by someone who is not the author: R-5 | Do not merge until it is fixed. These rules protect readers from injury, damaged hardware, or a page they cannot use. |
+| **Should** | All other rules for structure (S), procedures (P), terminology (T), numbers and units (U), figures (F), and visual style (V) | Fix it, or ask the author to. A small miss does not block a useful change. The reviewer can tidy it in a follow-up PR. |
+| **Aim for** | Writing rules W-1 to W-10 (sentence length, voice, no semicolons, and so on) | These are targets, not gates. Match the pages around your change. |
 
----
+**Before a tagged release**, the release rules apply in full. A non-author walks through each changed section (R-6), and pages affected by hardware or software changes are reviewed (R-7). Polish is enforced at a release.
 
-## Notes for senior project team
-
-### Criteria for standards
+</details>
 
 <details markdown="1">
-<summary>How many we need and where they are</summary>
+<summary>Changing a rule</summary>
 
-#### 1. Standards count (project needs 9)
-{:.no_toc}
+Rules can change. The guide should change with the people who use it.
 
-This page cites 8 documentation standards plus Diátaxis. Diátaxis is a framework, not a standard, so do not count it.
+- **Team** rules are choices the 2026 team made, and each one states its reason. To change one, open a PR to this page with your reason. If the old reason no longer holds, that is enough.
+- **Req**, **Rec**, and **Model** rules come from a standard or from Diátaxis that the guide adopted. To change one, you are changing which standard the guide follows. Treat that as a [structural change](#content-changes-and-structural-changes).
 
-| # | Standard | # | Standard |
+</details>
+
+## Content changes and structural changes
+
+Most changes are content changes. They keep the guide current, so they should be easy. Structural changes alter how the guide is organized, and they are the ones that could undo the foundation.
+
+<details markdown="1">
+<summary>Which is which</summary>
+
+| Content change (normal review) | Structural change (name the decision it affects) |
+|---|---|
+| Fix a typo, a step, a part number, or a broken link | Add, remove, rename, or merge a page or section |
+| Update a procedure that changed upstream | Reorder the navigation (`_data/navigation.yml`) |
+| Add a photo, a tip, or a diagram inside a section | Move content to a different section |
+| Add a glossary entry | Change a design decision (D-1 to D-8) or a Req, Rec, or Model rule |
+| Close a known issue | Change `_layouts/` or `_includes/` in a way that affects every page |
+
+**If your PR includes anything in the right column, say in the PR description which design decision it changes and why. A maintainer approves structural changes.**
+
+</details>
+
+## Why the guide is built this way
+
+Each decision below says what it was for. A future change can then keep the goal, even if it changes the method.
+
+<details markdown="1">
+<summary>Design decisions and when to reconsider them</summary>
+
+| # | Decision | Why | Reconsider it if |
 |---|---|---|---|
-| 1 | IEC/IEEE 82079-1:2019 | 5 | NIST SP 811 (2008) |
-| 2 | ISO/IEC/IEEE 26514:2022 | 6 | ASD-STE100 Issue 9 |
-| 3 | DIN SPEC 3105-1:2020 | 7 | WCAG 2.2 |
-| 4 | ANSI Z535.6-2023 | 8 | IEC 60617 |
-
-#### 2. Additional (content) standards from project plan
-{:.no_toc}
-
-These will be cited inside the steps they govern, not on this page. (Senior Project team choose one more to meet 9 criteria)
-
-- **TOP CHOICE: NFPA 780-2026, Installation of Lightning Protection Systems**<br>Antenna section: grounding and surge protection. Lightning is the only WARNING-level hazard in the guide, so this one carries weight.
-- **47 CFR Part 15, Radio Frequency Devices**<br>Build section: justifies DC-line chokes and linear supplies as required steps (RF noise degrades weak-signal reception).
-- **IEC 62368-1:2023, Audio/video, information and communication technology equipment - Safety**<br>Build/Preparation: identifies where hazardous energy enters the station; feeds the safety messages written under ANSI Z535.6.
-- **IEC 60529, Degrees of protection provided by enclosures (IP Code)**<br>Antenna section: gives the weatherproofing an IP rating target.
-- **ISO/IEC/IEEE 26513:2017** (testing user documentation) and **ISO/IEC/IEEE 29119-1:2022** (test concepts) were in the plan but are now covered by rule R-6 and 82079-1 clause 6.3.3.
+| D-1 | The guide is Markdown in this repository, built by Jekyll and served on GitHub Pages. | Free hosting under HamSCI. Every change has a history and a review. Anyone with a GitHub account can propose a fix. | HamSCI moves its documentation to another platform. |
+| D-2 | Sections follow the order of the work: About, Preparation, Materials, Receiver, Software, HF Antenna, Operation. | A reader works through a deployment top to bottom (rule S-7). The earlier layout grouped content by topic, so readers had to jump between pages. | The deployment process itself changes order. |
+| D-3 | One page per section, with a sidebar of its headings. Not one page per step. | The reader sees where they are in the section and can print a whole section for a site with no internet (V-12). Fewer files stay in sync. | A section grows too long to scroll or print. Split it into sub-parts first (S-9). |
+| D-4 | Each part of a page is one Diátaxis type: tutorial, how-to, reference, or explanation (S-1). | The standards require an information model (see [The information model: Diátaxis](#diataxis)). Mixing steps, part lists, and background in one block is the most common reason documentation is hard to follow. | A different information model is adopted for all of HamSCI's guides. |
+| D-5 | The guide links to manufacturer manuals instead of copying them. For example, the antenna section links to the DXE manual and adds HFRx-specific tips. | A copy goes out of date when the manufacturer updates the manual. The guide adds only what is specific to the HFRx station. | A manual disappears or becomes unavailable. Then summarize it and cite the last version. |
+| D-6 | Old content is kept on the Archive page instead of being deleted. | Nothing written before the rebuild is lost. Content moves out of the Archive once it is checked and placed in a section. | All archived content has been moved or judged obsolete. |
+| D-7 | Diagrams are drawn in editable tools, and the source file is committed next to the exported image (F-7). | Anyone can update a diagram without redrawing it. Open hardware documentation must publish editable sources (DIN SPEC 3105-1). | Never. Always commit the source. |
+| D-8 | Writing rules are based on published standards and kept on this page (see [Standards foundation](#standards-foundation) and [Rules](#rules)). | A reviewer can settle a disagreement by pointing to a rule instead of a preference. | See [Changing a rule](#how-strictly-the-rules-apply). |
 
 </details>
 
-### Verification for AI's content
+## How the files are laid out
+
+The website is everything inside `docs/`. GitHub Pages builds the site from `main`, folder `/docs`.
 
 <details markdown="1">
-<summary>How did Claude read and interpret the technical standards 2026-11-10</summary>
+<summary>File tree</summary>
 
-#### 3. Verification status of the rules below
-{:.no_toc}
-
-- **Read directly from the copies in the standards folder:** 82079-1, 26514, DIN SPEC 3105-1, NIST SP 811, ASD-STE100.
-- **IEC 60617:** read from the symbol chart in the folder (`toaz.info-iec-60617-symbols-pr...pdf`). This is a third-party chart (2014) of selected symbols, not IEC's official database. It has earth/ground, bonding, coax, connectors, fuse, surge diverter, resistor, capacitor, inductor, diode, LED, transformer and "converter, general symbol". It has NO antenna symbol. Cite the official IEC 60617 database on the page, not the chart, and check any symbol the chart lacks (antenna, amplifier, filter) there.
-- **WCAG 2.2:** w3.org/TR/WCAG22 could not be fetched from this session. Read instead: W3C "What's New in WCAG 2.2" (Recommendation since 2023-10-05; 4.1.1 Parsing removed) and the WebAIM WCAG 2 checklist (wording and thresholds for each criterion cited below).
-- **Diataxis:** read diataxis.fr "Start here" and the full-site export (tutorials, how-to guides, reference, explanation, compass, workflow, complex hierarchies).
-- **Not read directly (no copy in the folder):** ANSI Z535.6 - rules taken from ANSI's and Clarion Safety's published summaries; every Z535.6 rule here is also backed by 82079-1 7.11.
-
-</details>
-
-### Example of using a rule
-
-<details markdown="1">
-<summary>How a standard was used to build this documentation</summary>
-
-#### 4. Contrast finding (rule V-3)
-{:.no_toc}
-
-Minima 2.5.1 defaults fail WCAG 1.4.3 on the `#fdfdfd` background: link color `#2a7ae2` = 4.15:1, grey text `#828282` = 3.78:1 (need 4.5:1).
-
-Fix in `assets/css/style.scss` before the `@import`:
-
-```scss
-$brand-color: #1f62c1;   // (5.77:1)
-$grey-color:  #6e6e6e;   // (5.01:1)
+```text
+HFRx/
+├── CONTRIBUTING.md          Short pointer to this page
+├── README.md                Repository overview and link to the site
+├── CITATION.cff             How to cite the hardware and documentation
+├── .github/ISSUE_TEMPLATE/  Templates for bug reports, questions, requests
+├── hardware/                Hardware design files
+├── src/                     Source code
+└── docs/                    The website
+    ├── _config.yml          Site-wide settings: title, base URL, release, license (maintainers)
+    ├── Gemfile              Ruby gems needed to build the site
+    ├── _data/
+    │   └── navigation.yml   Order and names of pages in the header and sidebar
+    ├── _layouts/
+    │   ├── page.html        Layout for section pages: title, sidebar, page info line
+    │   └── archive.html     Layout for the Archive: own Contents column
+    ├── _includes/
+    │   ├── header.html      Top bar. Builds its links from navigation.yml
+    │   ├── sidebar.html     Sidebar. Builds its links from navigation.yml and page headings
+    │   ├── footer.html      Footer
+    │   ├── custom-head.html Extra scripts and styles loaded on every page (Mermaid)
+    │   └── archive/         Old content shown on the Archive page
+    ├── assets/
+    │   ├── css/style.scss   All site styling: colors, callouts, sidebar
+    │   └── images/          Photos, screenshots, diagrams, and diagram source files
+    ├── index.md             About (home page)
+    ├── preparation.md       Preparation
+    ├── materials.md         Materials
+    ├── rcvr.md              Receiver
+    ├── prebuilt.md          Prebuilt station assembly
+    ├── software.md          Computer and software
+    ├── antenna.md           HF antenna
+    ├── operation.md         Operation
+    ├── archive.md           Archive of earlier documentation
+    └── contributors.md      This page: how to contribute, design decisions, rules
 ```
+
+Each page file starts with front matter like this:
+
+```yaml
+---
+layout: page
+title: Materials
+permalink: /materials/
+updated: 2026-12-01
+authors: Jane Doe, John Smith
+---
+```
+
+- `title` is the page's H1.
+- `permalink` is its URL under `/HFRx`.
+- `navigation.yml` sets the name shown in the header and sidebar. It can be shorter than `title`.
+
+</details>
+
+## What to change where
+
+<details markdown="1">
+<summary>Common tasks</summary>
+
+| To do this | Change these | Then check |
+|---|---|---|
+| Edit text on a page | The page's `.md` file, plus `updated:` and `authors:` | The page in a local preview |
+| Add an image | Put it in `docs/assets/images/`, named `<section>-<part>-<nn>.jpg` (F-10). Link it from the page with alt text (F-5). | It loads, and the alt text says what the reader needs |
+| Add or update a diagram | Commit the `.drawio` (or other source) file and the exported `.svg` side by side in `docs/assets/images/` (F-7) | The source opens and matches the export |
+| Add a page **(structural)** | 1. Create `docs/<name>.md` with `layout: page`, `title`, and `permalink`.<br>2. Add an entry to `_data/navigation.yml` in the right place. | It appears in the header and sidebar in the same order (V-15) |
+| Rename a page **(structural)** | 1. Change `title` and, if needed, `permalink`.<br>2. Update its entry in `navigation.yml`.<br>3. Search the repository for the old permalink and update every link. | No link points to the old URL |
+| Remove a page **(structural)** | 1. Move content still worth keeping to `_includes/archive/` and the Archive page (D-6).<br>2. Delete the page file.<br>3. Remove its entry from `navigation.yml`.<br>4. Search for links to it. | No link points to the removed page |
+| Reorder sections **(structural)** | `_data/navigation.yml` only | Header and sidebar both show the new order |
+| Change colors or styling | `docs/assets/css/style.scss` | Contrast still meets V-3 |
+| Change a site-wide setting | `docs/_config.yml` (maintainers). Restart the local preview after editing it. | The site still builds |
+
+To search for links, run this from the repository root:
+
+```bash
+grep -rn "/old-permalink/" docs
+```
+
+</details>
+
+## Preview the site on your computer
+
+<details markdown="1">
+<summary>Set up and run a local preview</summary>
+
+A local preview shows your change before anyone reviews it. You need Ruby and Bundler. On Ubuntu or Debian, install `ruby-full`, `ruby-dev`, and `build-essential` first.
+
+```bash
+cd docs
+bundle config set --local path 'vendor/bundle'
+bundle install
+bundle exec jekyll serve
+```
+
+Open `http://127.0.0.1:4000/HFRx/` in a browser. The page reloads when you save a file. Changes to `_config.yml` need a restart.
+
+Do not commit `vendor/`, `.bundle/`, or `Gemfile.lock`.
+
+</details>
+
+## Releases (maintainers)
+
+<details markdown="1">
+<summary>Steps to tag a release</summary>
+
+A release is a fixed version of the guide that others can cite.
+
+1. Close or list as known issues all defects found since the last release (R-6).
+2. Have someone outside the writing team walk through each changed section (R-6).
+3. Update `release:` in `docs/_config.yml`. Every page shows the new number.
+4. Create a tagged [GitHub release](https://github.com/HamSCI/HFRx/releases). In its notes, name the HFRx hardware version it covers (R-2).
+
+The first release, made at the end of the 2026 senior project, is the baseline this page describes.
 
 </details>
 
@@ -117,7 +249,7 @@ These standards govern how the guide is written, structured, and presented. Stan
 
 </details>
 
-### The information model: Diátaxis
+### The information model: Diátaxis {#diataxis}
 
 <details markdown="1">
 <summary>Why Diátaxis, and how its four types map onto the standards</summary>
@@ -206,20 +338,20 @@ Standard names are shortened in the tables: 82079 (IEC/IEEE 82079-1), 26514, DIN
 <details markdown="1">
 <summary>How pages, parts, and headings are organized</summary>
 
-| # | Rule | Basis |
+| # | Rule                                                                                                                                                                                                                                                     | Basis |
 |---|---|---|
-| S-1 | • Each H2 part on a section page is exactly one Diátaxis type: tutorial, how-to, reference, or explanation.<br>• If unsure, answer the two compass questions. | Req: 26514 8.3 (one information type per topic)<br>Model: Diátaxis compass |
+| S-1 | • Each H2 part on a section page is exactly one Diátaxis type: tutorial, how-to, reference, or explanation.<br>• If unsure, answer the two compass questions.                                                                                            | Req: 26514 8.3 (one information type per topic)<br>Model: Diátaxis compass |
 | S-2 | Part titles:<br>• How-to: a verb phrase that says exactly what the reader will achieve ("Install the antenna")<br>• Reference: a noun phrase ("Bill of materials")<br>• Explanation: a noun phrase, which may start with "About" ("About the GPS clock") | Req: 26514 8.5, 8.6<br>Model: Diátaxis how-to guides, explanation |
-| S-3 | • Keep reference data (part lists, specifications, settings) out of procedures.<br>• Keep background explanation out of both.<br>• Link between them instead. | Req: 26514 8.3<br>Rec: 82079 9.10.6<br>Model: Diátaxis ("keep explanation closely bounded") |
-| S-4 | Reference parts:<br>• describe and only describe, with neutral facts<br>• follow a fixed pattern<br>• are ordered the way the hardware is built (for example, the bill of materials grouped by subsystem) | Model: Diátaxis reference ("describe and only describe", "respect the structure of the machinery")<br>Req: 26514 8.7 (same structure for like information) |
-| S-5 | Headings:<br>• The page title is the only H1.<br>• Parts are H2, and sub-parts are H3.<br>• Never skip a level.<br>• Never use bold text as a fake heading. | Req: WCAG 1.3.1 (A), 2.4.6 (AA)<br>Rec: 82079 8.4.2.2 (no more than four levels) |
-| S-6 | Contents lists use the exact heading text. The site builds its contents lists from the headings, so this holds automatically. | Req: 26514 9.10.5 |
-| S-7 | Sections follow the order of the work: About, Preparation, Materials, Build, Operation. | Rec: 82079 8.3.3 (task and life-cycle order) |
-| S-8 | • The About section has a Glossary.<br>• Each section links a term to the Glossary on first use. | Req: 26514 8.11<br>Req: 82079 7.5 |
-| S-9 | Split a long task into smaller parts, with a short overview that shows how they connect. | Rec: 82079 8.3.4.3<br>Rec: 26514 8.6 |
-| S-10 | A safety part comes before any hands-on work, in Preparation:<br>• Its heading signals importance ("Safety: read before you start").<br>• It opens with a sentence telling the reader to read it. | Req: 82079 7.11.2, 7.11.4, 9.15.1 |
-| S-11 | Each section page opens with two or three sentences that say:<br>• what the page covers<br>• what the reader will have done by the end | Model: Diátaxis complex hierarchies (landing pages introduce, not just list)<br>Rec: 26514 8.6 (short overview) |
-| S-12 | • Add a part only when there is content for it.<br>• Placeholder headings are allowed while drafting.<br>• No page is released with an empty part. | Model: Diátaxis workflow (do not create empty structures)<br>Team: placeholders help us plan, but an empty heading misleads a reader. |
+| S-3 | • Keep reference data (part lists, specifications, settings) out of procedures.<br>• Keep background explanation out of both.<br>• Link between them instead.                                                                                            | Req: 26514 8.3<br>Rec: 82079 9.10.6<br>Model: Diátaxis ("keep explanation closely bounded") |
+| S-4 | Reference parts:<br>• describe and only describe, with neutral facts<br>• follow a fixed pattern<br>• are ordered the way the hardware is built (for example, the bill of materials grouped by subsystem)                                                | Model: Diátaxis reference ("describe and only describe", "respect the structure of the machinery")<br>Req: 26514 8.7 (same structure for like information) |
+| S-5 | Headings:<br>• The page title is the only H1.<br>• Parts are H2, and sub-parts are H3.<br>• Never skip a level.<br>• Never use bold text as a fake heading.                                                                                              | Req: WCAG 1.3.1 (A), 2.4.6 (AA)<br>Rec: 82079 8.4.2.2 (no more than four levels) |
+| S-6 | Contents lists use the exact heading text. The site builds its contents lists from the headings, so this holds automatically.                                                                                                                            | Req: 26514 9.10.5 |
+| S-7 | Sections follow the order of the work: About, Preparation, Materials, Receiver, Software, HF Antenna, Operation.                                                                                                                                         | Rec: 82079 8.3.3 (task and life-cycle order) |
+| S-8 | • The About section has a Glossary.<br>• Each section links a term to the Glossary on first use.                                                                                                                                                         | Req: 26514 8.11<br>Req: 82079 7.5 |
+| S-9 | Split a long task into smaller parts, with a short overview that shows how they connect.                                                                                                                                                                 | Rec: 82079 8.3.4.3<br>Rec: 26514 8.6 |
+| S-10 | A safety part comes before any hands-on work, in Preparation:<br>• Its heading signals importance ("Safety: read before you start").<br>• It opens with a sentence telling the reader to read it.                                                        | Req: 82079 7.11.2, 7.11.4, 9.15.1 |
+| S-11 | Each section page opens with two or three sentences that say:<br>• what the page covers<br>• what the reader will have done by the end                                                                                                                   | Model: Diátaxis complex hierarchies (landing pages introduce, not just list)<br>Rec: 26514 8.6 (short overview) |
+| S-12 | • Add a part only when there is content for it.<br>• Placeholder headings are allowed while drafting.<br>• No page is released with an empty part.                                                                                                       | Model: Diátaxis workflow (do not create empty structures)<br>Team: placeholders help us plan, but an empty heading misleads a reader. |
 
 </details>
 
@@ -337,7 +469,7 @@ The site uses the Minima 2.5 theme. These rules keep Minima's type and change on
 | # | Rule | Basis |
 |---|---|---|
 | V-1 | • One typeface: Minima's system font stack. Code uses the monospace font.<br>• Body text and tables: 16 px, line height 1.5.<br>• Headings: H2 28 px bold, with a divider line above. H3 20 px bold.<br>• Sidebar and Contents lists: 14 px to 16 px. Inline code: 15 px.<br>• No web fonts. | Team: system fonts load instantly on a weak connection at the farm.<br>Info: 82079 9.10.1 note (line spacing of at least 120 %; 1.5 meets it) |
-| V-2 | Layout:<br>• Frame: 1100 px wide.<br>• Sidebar column: 200 px. Contents column on this page and the Archive: 260 px.<br>• Below 800 px, the sidebar stacks above the text.<br><br>Pages must still work:<br>• at 320 px width with no sideways scrolling (wide tables may scroll)<br>• at 200 % zoom<br>• with enlarged text spacing | Team: layout values as built.<br>Req: WCAG 1.4.4, 1.4.10, 1.4.12 (AA) |
+| V-2 | Layout:<br>• Frame: 1100 px wide.<br>• Sidebar column: 200 px. Contents column on the Archive: 260 px.<br>• Below 800 px, the sidebar stacks above the text.<br><br>Pages must still work:<br>• at 320 px width with no sideways scrolling (wide tables may scroll)<br>• at 200 % zoom<br>• with enlarged text spacing | Team: layout values as built.<br>Req: WCAG 1.4.4, 1.4.10, 1.4.12 (AA) |
 | V-3 | Minimum contrast against the background:<br>• normal text: 4.5:1<br>• large text (24 px, or 18.66 px bold): 3:1<br>• icons, borders, and focus outlines: 3:1 | Req: WCAG 1.4.3, 1.4.11 (AA)<br>Req: 26514 9.7.1 (text legible against its background) |
 | V-4 | Color is never the only cue:<br>• Each callout carries its signal word as text.<br>• Links are always underlined, because links shown only by color need an extra cue. | Req: WCAG 1.4.1 (A)<br>Rec: 82079 9.13<br>Rec: 26514 9.7.1, 9.9 |
 | V-5 | Safety colors (red, orange, yellow) are used only for safety callouts. | Req: 82079 9.11.1<br>Rec: 26514 9.9 |
@@ -409,6 +541,3 @@ IEC 60617 symbols the HFRx diagrams are expected to need:
 | R-7 | When the hardware or software changes, review the affected pages before the next release. | Req: 82079 6.5 (keep information current across versions)<br>Rec: 82079 5.3.4 |
 
 </details>
-
-</div>
-</div>

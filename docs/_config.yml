@@ -26,7 +26,7 @@ domain: hamsci.github.io
 url: "https://hamsci.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Documentation release info (maintainers only, rules R-1 to R-3)
-release: "draft"                         # change only when tagging a GitHub release
+release: v0.1.0                        # change only when tagging a GitHub release
 license: "TBD (see rule R-3)"
 default_authors: "HamSCI HFRx contributors"   # pages override with authors: in front matter
 repo_url: "https://github.com/HamSCI/HFRx"

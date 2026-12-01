@@ -2,6 +2,7 @@
 layout: page
 title: Computer and Software
 permalink: /software/
+updated: 2026-12-01
 ---
 
 ## Computer 

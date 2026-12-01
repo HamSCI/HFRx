@@ -53,8 +53,8 @@ Before connecting the RX-888 SDR to anything, there are some necessary modificat
 
 | Item                  | Source                                                                                                                  | Information  &  Support                                                                                        |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| RX888 MkII SDR        | [OpenSourceLabs](https://opensourcesdrlab.com/products/rx888-mkii-16bit-sdr-receiver-radio-ltc2208-adc-upgrade-rx888-1) | [Instructions](https://github.com/ik1xpv/ExtIO_sddc) [Linux Drivers](https://github.com/cozycactus/SoapyRX888) |
-| GPS Clock+Thermal kit | [TAPR RX-888 Clock kit and thermal pad](https://tapr.org/product/rx888-clock-kit-and-thermal-pad/)                      | [Instructions](https://turnislandsystems.com/wp-content/uploads/2024/05/RX888-Kit-2.pdf)                       |
+| RX888 MkII SDR        | [OpenSourceLabs](https://opensourcesdrlab.com/products/rx888-mkii-16bit-sdr-receiver-radio-ltc2208-adc-upgrade-rx888-1) | [ExtIO_sddc docs (GitHub)](https://github.com/ik1xpv/ExtIO_sddc) [Linux Drivers](https://github.com/cozycactus/SoapyRX888) |
+| GPS Clock+Thermal kit | [TAPR RX-888 Clock kit and thermal pad](https://tapr.org/product/rx888-clock-kit-and-thermal-pad/)                      | [TAPR clock kit instructions (PDF)](https://turnislandsystems.com/wp-content/uploads/2024/05/RX888-Kit-2.pdf)                       |
 
 ###  Modification Procedure
 

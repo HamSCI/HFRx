@@ -7,15 +7,13 @@ permalink: /operation/
 <!-- ## and ### headings appear in sidebar automatically (limit set in sidebar.html)-->
 
 ## Operation
-## The PSWS Control System
+## ⚙️ [PSWS Central Control System](https://pswsnetwork.eng.ua.edu)
 
 The PSWS node network is managed by **Bill Engelke AB4EJ**, with servers and support from the University of Alabama. Bill is retired from the university.
 
 If you are looking to build a PSWS, you will need to join the **HamSCI PSWS Google Groups** and request Bill's email address. Creation of node IDs is a manual process.
 
 <img width="945" height="920" alt="PSWS Central Control System" src="https://github.com/user-attachments/assets/0cba88dd-6d8f-47e9-a25e-20fad27157e3" />
-
-## ⚙️ [PSWS Central Control System](https://pswsnetwork.eng.ua.edu)
 
 ---
 

@@ -7,9 +7,6 @@ permalink: /materials/
 <!-- ## and ### headings appear in sidebar automatically (limit set in sidebar.html)-->
 
 ## Bill of Materials
-### HFRx PSWS System Diagram - 
-<img width="1126" height="883" alt="image" src="https://github.com/user-attachments/assets/7aa3be83-437b-482b-9f17-ad3fe38da1c9" />  
-
 
 |  Item     |  Source     | Information  &  Support      |
 |---------|-----------|-----------|

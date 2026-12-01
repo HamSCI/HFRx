@@ -5,7 +5,6 @@ permalink: /rcvr/
 ---
 
 
-
 <!-- ## and ### headings appear in sidebar automatically (limit set in sidebar.html)-->
 
 # Receiver

@@ -2,6 +2,8 @@
 layout: page
 title: Materials
 permalink: /materials/
+updated: 2026-12-01
+"authors:": Santino Gregorovic
 ---
 
 <!-- ## and ### headings appear in sidebar automatically (limit set in sidebar.html)-->

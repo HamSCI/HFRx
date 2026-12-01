@@ -132,4 +132,19 @@ img { height: auto; }  // keep image proportions when resized
   margin: 0 auto;    // split the leftover space equally on both sides
 }
 
+// page info: release/date under the title, authors/license/links at the bottom (rules R-1, V-16)
+.page-meta {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;   // 14 px
+  color: $grey-color;    // 5.01:1
+}
+.page-info {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid $grey-color-light;
+  font-size: 0.875rem;
+  color: $grey-color;
+  p { margin-bottom: 0.25rem; }
+}
+
 

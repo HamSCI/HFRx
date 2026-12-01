@@ -19,6 +19,7 @@ If you find an error or have a problem with any part of the project, please let 
 This guide is for an amateur radio operator or engineering student who wants to build and deploy an HFRx station. You should be able to:
 * use basic hand tools and follow an assembly drawing
 * run commands in a Linux terminal
+
 You do not need prior experience with software defined radios.
 
 The guide follows the station from start to finish: **Preparation** (site and workspace), **Materials** (parts list), **Receiver** and **Antenna** (assembly), **Software** (computer setup), and **Operation** (running the station and getting help).

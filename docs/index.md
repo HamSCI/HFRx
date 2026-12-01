@@ -10,7 +10,7 @@ updated: 2026-12-01
 
 <img width="800" alt="HamSCI Personal Space Weather Station logo: The HamSCI HFRx Personal Space Weather Station" src="https://github.com/user-attachments/assets/a0651ac2-537b-4f7f-a534-ad8915e99b9a" />
 
-Welcome to our documentation site for the HamSCI HFRx Personal Space Weather Station - PSWS. Browse the pages linked in the header for information about the project, how to build and admin your own PSWS, and how to contribute your received data to the HamSCI PSWS Project!
+Welcome to our documentation site for the HamSCI HFRx Personal Space Weather Station - PSWS. Browse the pages linked in the sidebar for information about the project, how to build and admin your own PSWS, and how to contribute your received data to the HamSCI PSWS Project!
 
 If you find an error or have a problem with any part of the project, please let us know by [**opening a new issue**](https://github.com/HamSCI/HFRx/issues/new/choose). This leaves a public record of outstanding issues and solutions that can help others. 
 

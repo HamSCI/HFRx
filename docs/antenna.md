@@ -25,8 +25,7 @@ The [RSEAV-1](https://www.dxengineering.com/part/dx-engineering/dxe-rseav-1/7264
 You can find the manual [here](https://static.dxengineering.com/global/images/instructions/dxe-rseav-1fvi.pdf). Read this section for notes on assembly and installation that are not covered by the manual.
 
 #### Assembly Notes
-_Note about applying anti-seize_
-_Majid's adapter?_
+Follow the manual for each assembly step. These tips come from our build. Work over a towel and keep each part in its bag until you need it. The small nuts and screws roll away easily. Before you close the matching unit, move both J2 and J3 to pins 2 and 3 so DC power arrives on its own cable. If only one jumper moves, the antenna does not work. Apply Jet-Lube SS-30 anti-seize to all stainless steel threads and to the joints between the aluminum elements. Never put anti-seize on the RF or power connectors. Use dielectric grease on the F connectors instead. If you have a HamSCI prebuilt station, connect the antenna's DC power as shown on the [Prebuilt Station Assembly]({{ "/prebuilt/" | relative_url }}). Join the elements on a flat table so the screw holes line up. The assembled antenna is 2.59 m (8.5 ft) long, so plan where it will go. Keep the shipping box to store the antenna.
 
 #### Site Installation Notes
 We recommend that you trench the cable in order to make the system more durable in order to protect it from lawnmowers and animals. _Link to info on trenching cables._ However, laying the cable on the ground will work for a temporary or low-cost installation. Because this is an active antenna (receives power), we advise [outdoor coax cable](https://www.truecable.com/products/rg6-quad-shield-outdoor), which has a solid copper core, to limit voltage drop across the cable run. 

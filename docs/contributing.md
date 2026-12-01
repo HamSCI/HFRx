@@ -5,13 +5,13 @@ permalink: /contributing/
 updated: 2026-12-01
 authors: Santino Gregorovic, Jason Lai, Sanika Chaturvedi, Kristina Collins
 ---
-# How to contribute
+## How to contribute
 Contributions to HamSCI documentation are welcomed and highly encouraged! They can take many forms, including designing new hardware, improving documentation, fixing typos, etc. Even creating interesting pictures and videos and sharing them helps.
 
-## Implementing repository changes
+### Implementing repository changes
 The easiest way to contribute is through a separate fork of the repository and submitting a Pull Request. One of the core developers will review the pull request and integrate it into the `master` branch. Preferably, for each Pull Request, there is an accompanying issue (created by you or not) which the Pull Request addresses. In this case, feel free to use the phrase "(closes #XXX)" in the text of the Pull Request, where `XXX` is the number of the issue that you have solved. The PR should be in its own separate branch following the naming `feature/<name>`, where `name` is a short, descriptive name of the additional feature or bug.
 
-# Engineering Standards
+## Engineering Standards
 
 This page is for anyone who changes the HFRx guide. It explains how to contribute, why the guide is built the way it is, and the rules every page follows.
 

@@ -2,6 +2,7 @@
 layout: page
 title: Preparation
 permalink: /preparation/
+updated: 2026-12-01
 ---
 
 <!-- ## and ### headings appear in sidebar automatically (limit set in sidebar.html)-->

@@ -30,4 +30,4 @@ If you are looking to build a PSWS, you will need to join the **HamSCI PSWS Goog
 
 ## Troubleshooting
 
-If you find an error or run into a problem with any part of the project, please let us know by [**opening a new issue**](../issues/new). This leaves a public record of outstanding issues and solutions that can help others. You can also ask for help on the [HamSCI mailing list](https://groups.google.com/g/hamsci), although we recommend posting an issue first and linking to it in your email.  
+If you find an error or run into a problem with any part of the project, please let us know by [**opening a new issue**](https://github.com/HamSCI/HFRx/issues/new/choose). This leaves a public record of outstanding issues and solutions that can help others. You can also ask for help on the [HamSCI mailing list](https://groups.google.com/g/hamsci), although we recommend posting an issue first and linking to it in your email.  

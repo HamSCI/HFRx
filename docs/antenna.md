@@ -7,10 +7,9 @@ permalink: /antenna/
 ## HF Antenna Options
 There are several options for the HF antenna, depending on the nature of your site. 
 
-
-| <img src="assets/images/K3DFD-LBE-1420.png" width="200"> | <img src="assets/images/K3DFD-LBE-1420.png" width="200"> | <img src="assets/images/K3DFD-LBE-1420.png" width="200"> | <img src="assets/images/K3DFD-LBE-1420.png" width="200"> |
+<!-- | <img src="assets/images/K3DFD-LBE-1420.png" width="200"> | <img src="assets/images/K3DFD-LBE-1420.png" width="200"> | <img src="assets/images/K3DFD-LBE-1420.png" width="200"> | <img src="assets/images/K3DFD-LBE-1420.png" width="200"> |
 | :---: | :---: | :---: | :---: |
-| RSEAV-1 (K3LR) | Mag Loop (W8EDU) | SAS (W2NAF) | End-Fed Wire (AD8Y) |
+| RSEAV-1 (K3LR) | Mag Loop (W8EDU) | SAS (W2NAF) | End-Fed Wire (AD8Y) | -->
 
 | **Antenna Type**            | **Description**                                                              | **Pros**                                         | **Cons**                                                                          | **User Group**                                           | **Recommended Model**                                                                    |
 |-----------------------------|------------------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------------------------------|----------------------------------------------------------|------------------------------------------------------------------------------------------|

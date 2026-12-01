@@ -5,17 +5,23 @@
 layout: page
 title: About
 permalink: /
+updated: 2026-12-01
 ---
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/a0651ac2-537b-4f7f-a534-ad8915e99b9a" />
+<img width="800" alt="HamSCI Personal Space Weather Station logo: The HamSCI HFRx Personal Space Weather Station" src="https://github.com/user-attachments/assets/a0651ac2-537b-4f7f-a534-ad8915e99b9a" />
 
-Welcome to our documentation site for the HamSCI HRFx Personal Space Weather Station - PSWS. Browse the pages linked in the header for information about the project, how to build and admin your own PSWS, and how to contribute your received data to the HamSCI PSWS Project!
+Welcome to our documentation site for the HamSCI HFRx Personal Space Weather Station - PSWS. Browse the pages linked in the header for information about the project, how to build and admin your own PSWS, and how to contribute your received data to the HamSCI PSWS Project!
 
 If you find an error or have a problem with any part of the project, please let us know by [**opening a new issue**](https://github.com/HamSCI/HFRx/issues/new/choose). This leaves a public record of outstanding issues and solutions that can help others. 
 
+## Who this guide is for
 
-___
-&nbsp; 
+This guide is for an amateur radio operator or engineering student who wants to build and deploy an HFRx station. You should be able to:
+- use basic hand tools and follow an assembly drawing
+- run commands in a Linux terminal
+You do not need prior experience with software defined radios.
+
+The guide follows the station from start to finish: **Preparation** (site and workspace), **Materials** (parts list), **Receiver** and **Antenna** (assembly), **Software** (computer setup), and **Operation** (running the station and getting help).
 
 ## About PSWS
 
@@ -27,19 +33,19 @@ The Ham radio Science Citizen Investigation (HamSCI) Personal Space Weather Stat
 
 The PSWS project is a joint endeavor between professional researchers and volunteer citizen scientists and is motivated by questions from both communities:
 
-**Science Questions**
+### Science Questions
 * How does the ionosphere respond to inputs from space and from the neutral atmosphere?
 * How does the ionosphere couple with the neutral atmosphere and with space?
 * What are the sources of medium and large scale traveling ionospheric disturbances?
 * What are the causes of Sporadic E?
 
-**Amateur Radio Questions**
+### Amateur Radio Questions
 * How do disturbances such as solar flares, geomagnetic storms, and traveling ionospheric disturbances affect radio wave propagation?
 * How does ionospheric science help amateur radio operators improve communications?
 * How can I make measurements in my own backyard that will help improve my amateur radio operations?
 
 
-This project is led by the [The University of Scranton](http://scranton.edu/), in collaboration with the [Tucson Amateur Packet Radio, Inc.](https://tapr.org/) (TAPR), [Case Western Reserve University](https://case.edu/),  the [University of Alabama](http://ua.edu/), the [New Jersey Institute of Technology Center for Solar Terrestrial Research (NJIT-CSTR)](https://research.njit.edu/cstr/), the [Space Science Institute](https://www.spacescience.org), and the [Massachusetts Institute of Technology Haystack Observatory](https://www.haystack.mit.edu/), as a part of [Ham Radio Science Citizen Investigation](https://hamsci.org).
+This project is led by [The University of Scranton](https://scranton.edu/), in collaboration with the [Tucson Amateur Packet Radio, Inc.](https://tapr.org/) (TAPR), [Case Western Reserve University](https://case.edu/),  the [University of Alabama](http://ua.edu/), the [New Jersey Institute of Technology Center for Solar Terrestrial Research (NJIT-CSTR)](https://research.njit.edu/cstr/), the [Space Science Institute](https://www.spacescience.org), and the [Massachusetts Institute of Technology Haystack Observatory](https://www.haystack.mit.edu/), as a part of [Ham Radio Science Citizen Investigation](https://hamsci.org).
 
 <!--### Theory of Operation
 
@@ -63,7 +69,7 @@ _text_
 
 ### Glossary
 
-_text_->
+_text_-->
 
 
 

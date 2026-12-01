@@ -75,7 +75,7 @@ Before connecting the RX-888 SDR to anything, there are some necessary modificat
 <img width="410" height="489" alt="TAPR GPS Adapter in-place" src="https://github.com/user-attachments/assets/64c58919-6650-4212-849b-a20278f6dd6d" />
 
 
-### Configure the Leo Bodnar LBE-1420 GPS clock output
+## Configure the Leo Bodnar LBE-1420 GPS clock output
  - Visit the [Leo Bodnar website](http://www.leobodnar.com/shop/) and select your GPS Disciplined Oscillator model and download the configuration software for your operating system. Note: Use a different PC than the PSWS Beelink to run the Bodnar configuration software.
  - Connect the GPS to your PC — the LED will light up and start the configuration software  
 

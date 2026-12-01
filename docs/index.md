@@ -19,9 +19,10 @@ ___
 
 ## About PSWS
 
-_text_
+The HamSCI Personal Space Weather Station HF Receiver (HFRx) is the most sophisticated component of the HamSCI Personal Space Weather Station (PSWS).  It is a wide bandwidth SDR (software defined radio) system capable of receiving the entire MF and HF bands, converting radio signals into high speed digital data streams.   It is able to measure Doppler shift while receiving multiple standard frequency stations (eg WWV/H on five frequencies, simultaneously).  Further, it can decode digital mode signals, such as  WSPR/FST4w. All data is uploaded to HamSCI data servers for later research and analysis.
 
-### Theory of Operation
+
+<!--### Theory of Operation
 
 _text_
 
@@ -43,7 +44,7 @@ _text_
 
 ### Glossary
 
-_text_
+_text_->
 
 
 

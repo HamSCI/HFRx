@@ -5,7 +5,7 @@
 layout: page
 title: About
 permalink: /
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 <img width="800" alt="HamSCI Personal Space Weather Station logo: The HamSCI HFRx Personal Space Weather Station" src="https://github.com/user-attachments/assets/a0651ac2-537b-4f7f-a534-ad8915e99b9a" />
@@ -24,9 +24,23 @@ You do not need prior experience with software defined radios.
 
 The guide follows the station from start to finish: **Preparation** (site and workspace), **Materials** (parts list), **Receiver** and **Antenna** (assembly), **Software** (computer setup), and **Operation** (running the station and getting help).
 
+## Quick start
+
+One USB stick turns a dedicated mini-PC into a complete station. The installation has four parts:
+
+1. Get the mini-PC and the radio hardware. See [Materials]({{ "/materials/" | relative_url }}) and [Computer requirements]({{ "/software/#computer-requirements" | relative_url }}).
+2. Download the SigMonD USB image and write it to a USB stick. See [Install SigMonD]({{ "/software/#install-sigmond" | relative_url }}).
+3. Start the mini-PC from the stick and answer a few questions.
+4. Wait about one hour. The station then runs and uploads its data.
+
+> **NOTICE** Data loss. Use a mini-PC and a USB stick with no data you need. The installation erases the internal drive of the mini-PC and the whole USB stick.
+{: .callout-notice}
+
+A dedicated computer allows proper resource allocation, so the station records and processes science data properly.
+
 ## About PSWS
 
-The HamSCI Personal Space Weather Station HF Receiver (HFRx) is the most sophisticated component of the HamSCI Personal Space Weather Station (PSWS).  It is a wide bandwidth SDR (software defined radio) system capable of receiving the entire MF and HF bands, converting radio signals into high speed digital data streams.   It is able to measure Doppler shift while receiving multiple standard frequency stations (eg WWV/H on five frequencies, simultaneously).  Further, it can decode digital mode signals, such as  WSPR/FST4w. All data is uploaded to HamSCI data servers for later research and analysis.
+The HamSCI Personal Space Weather Station HF Receiver (HFRx) is the most sophisticated component of the HamSCI Personal Space Weather Station (PSWS). It is a wideband software-defined radio (SDR) station. It receives the whole MF and HF spectrum at once and turns it into high-speed digital data. It measures the Doppler shift of several standard frequency stations at the same time, for example WWV and WWVH on five frequencies. It also decodes digital modes such as WSPR and FT8. All data goes to HamSCI data servers for research.
 
 ## What is the Personal Space Weather Station project?
 
@@ -47,6 +61,12 @@ The PSWS project is a joint endeavor between professional researchers and volunt
 
 
 This project is led by [The University of Scranton](https://scranton.edu/), in collaboration with the [Tucson Amateur Packet Radio, Inc.](https://tapr.org/) (TAPR), [Case Western Reserve University](https://case.edu/),  the [University of Alabama](http://ua.edu/), the [New Jersey Institute of Technology Center for Solar Terrestrial Research (NJIT-CSTR)](https://research.njit.edu/cstr/), the [Space Science Institute](https://www.spacescience.org), and the [Massachusetts Institute of Technology Haystack Observatory](https://www.haystack.mit.edu/), as a part of [Ham Radio Science Citizen Investigation](https://hamsci.org).
+
+## Credits
+
+The original concept for the HFRx is credited to Rob Robinett, AI6VN, who also developed [WSPRDaemon](https://wsprdaemon.org). Michael Hauan, AC0G, and Rob Robinett wrote [SigMonD](https://github.com/HamSCI/sigmond), the station software. Phil Karn, KA9Q, wrote [ka9q-radio](https://github.com/ka9q/ka9q-radio), which lets the RX888 collect accurate and reliable data. [TAPR](https://tapr.org) helped bring the HFRx from concept to reality.
+
+The National Science Foundation supports the PSWS network under grants AGS-2002278, AGS-1932972 and AGS-1932997 (DASI Track 1), and AGS-2432821, AGS-2432822, AGS-2432823 and AGS-2432824 (DASI Track 2).
 
 <!--### Theory of Operation
 

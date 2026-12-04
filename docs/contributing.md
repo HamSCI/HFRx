@@ -540,7 +540,7 @@ IEC 60617 symbols the HFRx diagrams are expected to need:
 |---|---|---|
 | R-1 | Every page shows its:<br>• title<br>• release number<br>• date<br>• authors<br>• license | Req: 82079 7.2.1 (title, date of issue, revision)<br>Req: DIN 5.1, 5.2<br>Team (every page): readers often land on a page straight from a search. |
 | R-2 | • Each release is a tagged GitHub release.<br>• Its notes name the HFRx hardware version it applies to. | Req: DIN 5.2<br>Plan: milestone M9 |
-| R-3 | Release the documentation under an open license that meets the OSHWA definition (for example CC BY-SA 4.0) | Req: DIN 3.2, 3.3, 5.1 |
+| R-3 | • Release the documentation under CC BY 4.0, an open license that meets the OSHWA definition.<br>• Credit material from other sources on the page where it appears. That material keeps its owner's license. | Req: DIN 3.2, 3.3, 5.1<br>Team: CC BY lets guide text be reused in CC BY journal articles, such as HardwareX, and by vendors and clubs, with credit as the only condition. |
 | R-4 | • Every part traces to the procurement record.<br>• Every command traces to the command log. | Req: 82079 5.3.4 (correctness)<br>Plan: milestones M3, M6 |
 | R-5 | A team member who did not write a section checks it against these rules before it is pushed. | Rec: 82079 6.3.3 (editing by someone other than the writer) |
 | R-6 | Before release:<br>• Someone outside the writing team who fits the audience (A-1) walks through each section.<br>• All defects are logged.<br>• Each defect is closed or listed as a known issue. | Rec: 82079 6.3.3 (walkthroughs, usability testing)<br>Plan: task 5.3, milestones M5, M9 |

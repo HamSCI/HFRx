@@ -3,11 +3,23 @@ Software Defined Radio Receiver for the HamSCI Personal Space Weather Station.
 
 ## [Check out the documentation pages here.](https://hamsci.github.io/HFRx)
 
+## License
+
+The documentation in `docs/` is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full text is in [LICENSE.txt](LICENSE.txt). You may share and adapt it for any purpose, including commercial use, if you give credit to the HamSCI HFRx contributors and link to the license.
+
+These are not covered by CC BY 4.0, and stay under their owners' terms:
+
+* photos, figures and screenshots that a page credits to another person or organization
+* screenshots of third-party software and product pages
+* external documents that the guide links to, such as vendor manuals
+
+Hardware design files and source code will carry their own licenses when they are added to `hardware/` and `src/`.
+
 - [X] Create a new repository using this template.
 - [X] Update docs/_config.yml with information about the specific hardware you're documenting.
 - [ ] Populate the docs pages. 
 - [ ] Edit CITATION.cff file.
-- [ ] [Select a license](https://choosealicense.com/non-software/) and add a LICENSE.txt file.
+- [X] [Select a license](https://choosealicense.com/non-software/) and add a LICENSE.txt file.
 - [ ] Update this README by filling out the table below (from [_HardwareX_](https://doi.org/10.5281/zenodo.3364474)) and deleting this checklist.
 - [X] Under Settings>Pages, set this to deploy as a Github page with main/docs as the root directory. You can find an example screenshot [here](https://github.com/HamSCI/hamsci-hardware/blob/main/docs/assets/images/deployment.png).
 - [ ] Verify that the documentation pages are published on hamsci.github.io.
@@ -18,6 +30,6 @@ Software Defined Radio Receiver for the HamSCI Personal Space Weather Station.
 |--------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |  			Subject area 		           |  			Please select the 			subject area most relevant to the original community for which 			this hardware was developed  			  			  				 Engineering 				and Material Science  							 Biological 				Sciences (e.g. Microbiology and Biochemistry)  				 Environmental, 				Planetary and Agricultural Sciences  				 Educational 				Tools and Open Source Alternatives to Existing Infrastructure  				 General 			 		 |
 |  			Hardware type 		          |  			 Imaging 				tools  				 Measuring 				physical properties and in-lab sensors  				 Biological 				sample handling and preparation  				 Field 				measurements and sensors  				 Electrical 				engineering and computer science  				 Mechanical 				engineering and materials science  				 Other [please 				specify] 			 		                                                                                                                                                                         |
-|  			Open Source License 		    |  			Please specify the open 			source license. For more details see the guide to authors.  			 		                                                                                                                                                                                                                                                                                                                                                           |
+|  			Open Source License 		    | Documentation: CC BY 4.0 (see LICENSE.txt). Hardware and source files: to be chosen when they are added. |
 |  			Cost of Hardware 		       |  			Approximate cost of 			hardware (complete breakdown will be included in the Bill of 			Materials). 		                                                                                                                                                                                                                                                                                                                                                   |
 |  			Source File Repository 		 |  			DOI 			URL to an approved source file repository: OSF, 			Mendeley 			Data 			or Zenodo. 			For example: http://doi.org/10.17605/OSF.IO/WGK7Q 		                                                                                                                                                                                                                                                                                                                 |

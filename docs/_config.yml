@@ -27,7 +27,8 @@ url: "https://hamsci.github.io" # the base hostname & protocol for your site, e.
 
 # Documentation release info (maintainers only, rules R-1 to R-3)
 release: v0.1.2                        # change only when tagging a GitHub release
-license: "TBD (see rule R-3)"
+license: "CC BY 4.0"                  # rule R-3; see LICENSE.txt and the README
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 default_authors: "HamSCI HFRx contributors"   # pages override with authors: in front matter
 repo_url: "https://github.com/HamSCI/HFRx"
 
